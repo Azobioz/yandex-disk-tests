@@ -1,0 +1,1 @@
+rootProject.name = "yandex_disk_tests"

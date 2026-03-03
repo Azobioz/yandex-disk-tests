@@ -1,0 +1,7 @@
+version: "3.8"
+
+services:
+  tests:
+    image: azobioz/yandex-disk-tests:latest
+    environment:
+      - TOKEN=${TOKEN}
